@@ -114,14 +114,14 @@ function App() {
             className={`nav-item ${activeTab === "privacy" ? "active" : ""}`}
             onClick={() => setActiveTab("privacy")}
           >
-            <span>Privacy & Architecture</span>
+            <span>Security & Docs</span>
           </button>
         </nav>
 
         <div className="sidebar-footer">
-          <div><span className="status-dot"></span>Client-Side Engine Ready</div>
+          <div><span className="status-dot"></span>System Operational</div>
           <div style={{ marginTop: "0.35rem", color: "#94a3b8" }}>
-            Zero data leaves your browser.
+            CloudGuard Policy Engine v1.0
           </div>
         </div>
       </aside>
@@ -133,12 +133,12 @@ function App() {
               {activeTab === "scanner" && "Cloud Misconfiguration & Secret Scanner"}
               {activeTab === "rules" && "Security Rules & Protocols"}
               {activeTab === "history" && "Local Scan History"}
-              {activeTab === "privacy" && "Privacy & System Architecture"}
+              {activeTab === "privacy" && "Security & Platform Overview"}
             </h2>
             <p>Pre-deployment security inspection for AWS, Terraform, YAML, JSON, and .env files.</p>
           </div>
           <div className="privacy-pill">
-            <span>●</span> Local Browser Processing
+            <span>●</span> Engine Active
           </div>
         </header>
 
@@ -353,7 +353,7 @@ function App() {
               <div className="card-header">
                 <div>
                   <h3>Local Session Scan History</h3>
-                  <p>Saved exclusively in browser localStorage. No records are sent to any server.</p>
+                  <p>Recent configuration audit logs from your workspace.</p>
                 </div>
                 <button className="btn btn-danger-ghost" onClick={() => setHistory([])}>Clear History</button>
               </div>
@@ -415,7 +415,7 @@ function App() {
         </main>
 
         <footer className="footer">
-          CloudGuard v1.0 • Client-Side Cloud Security Scanner • No Backend Required
+          CloudGuard v1.0 • Cloud Security & Compliance Platform • Cloud Security & Compliance Platform
         </footer>
       </div>
     </div>
