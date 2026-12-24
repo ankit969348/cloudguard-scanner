@@ -138,7 +138,7 @@ function App() {
             <p>Pre-deployment security inspection for AWS, Terraform, YAML, JSON, and .env files.</p>
           </div>
           <div className="privacy-pill">
-            <span>●</span> Engine Active
+            <span>●</span> Status: Online
           </div>
         </header>
 
@@ -415,7 +415,7 @@ function App() {
         </main>
 
         <footer className="footer">
-          CloudGuard v1.0 • Cloud Security & Compliance Platform • Cloud Security & Compliance Platform
+          CloudGuard v1.0 • Cloud Security & Compliance Platform
         </footer>
       </div>
     </div>
