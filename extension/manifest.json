@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "CloudGuard Config Inspector",
+  "version": "1.0",
+  "description": "Detects cloud misconfigurations and leaked secrets on GitHub config pages.",
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
