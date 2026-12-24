@@ -1,3 +1,4 @@
+import DocsSection from "./DocsSection";
 import { useState, useEffect } from "react";
 import { CLOUD_RULES, SAMPLE_CONFIG, scanConfigText, calculateRiskScore } from "./rules";
 import "./App.css";
@@ -410,6 +411,7 @@ function App() {
                   <p>Runs automatically on every git push and pull request using scan.yml to block misconfigurations before deployment.</p>
                 </div>
               </div>
+          <DocsSection />
             </section>
           )}
         </main>
