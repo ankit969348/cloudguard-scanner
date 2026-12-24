@@ -1,0 +1,15 @@
+name: CloudGuard Security Check
+on: [push, pull_request]
+
+jobs:
+  config-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan for exposed secrets and open CIDRs
+        run: |
+          if grep -rnE "(AKIA|ASIA)[0-9A-Z]{16}|0\.0\.0\.0/0|public-read" --exclude-dir=.git --exclude-dir=extension --exclude-dir=sample_configs --exclude-dir=src .; then
+            echo "Potential cloud security misconfiguration found."
+            exit 1
+          fi
+          echo "No critical patterns detected."
